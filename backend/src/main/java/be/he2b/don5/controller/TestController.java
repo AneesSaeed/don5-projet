@@ -5,9 +5,9 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping("/test")
+@RequestMapping("/")
 public class TestController {
-    @GetMapping("/test")
+    @GetMapping("test")
     public String publicHello() {
         return "Hello from spring!";
     }   
